@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-13.2",
+  "revision": "2026-12-14.1",
   "title": "REHAB exercise library",
   "notes": "Draft for physiotherapist review. Both knees: provisional patellar tendon irritation; Bulgarian split squats suspended. No automatic progression. If pain exceeds the exercise limit, stop or modify. If symptoms are worse next morning, reduce load. Seek prompt medical care for hot/red swollen knee, fever, sudden severe pain or inability to straighten it. Optional percussion therapy is for comfortable muscle tissue only, not for treatment of the painful tendon. Confirm suitability with your physiotherapist before enabling.",
   "sources": [
@@ -30,7 +30,7 @@
         6
       ],
       "figure": "wall",
-      "instructions": "Lean against a wall, feet hip-width apart. Slide only to a comfortable knee angle. Keep weight even and breathe normally.",
+      "instructions": "Stand with your back against a wall and feet hip-width apart, about a comfortable step out from the wall.\nSlide down a small distance, keeping both heels on the floor and knees pointing in the same direction as your toes.\nChoose a shallow angle that is comfortable for both knees; you do not need to reach a right angle. Keep your back supported, weight even across both feet and breathe normally.\nHold without moving. When the timer ends, straighten your legs gently and rest.",
       "avoid": "Do not deepen the bend or add weights for now. Use the dosage agreed with your physiotherapist.",
       "painLimit": 3
     },
@@ -55,7 +55,7 @@
         6
       ],
       "figure": "hamstring",
-      "instructions": "Lie on your back. Use a strap around the foot to raise one leg. Keep the pelvis down and knee slightly bent if needed.",
+      "instructions": "Lie on your back with one foot on the floor and that knee bent. Loop a towel or strap around the other foot.\nLift the strapped leg slowly towards the ceiling, keeping your hips level and your lower back relaxed against the floor. Keep the raised knee slightly bent if necessary.\nStop when you feel a gentle pull in the back of the raised thigh. Do not pull the foot or straighten the knee further to chase more range.\nHold and breathe normally. Lower slowly before changing sides. The displayed side is the raised leg.",
       "avoid": "Gentle muscular tension only; no knee or nerve-like pain.",
       "painLimit": 0
     },
@@ -80,7 +80,7 @@
         6
       ],
       "figure": "figure4",
-      "instructions": "Lie on your back, cross one ankle over the other thigh. Gently bring the supporting thigh towards you.",
+      "instructions": "Lie on your back with both knees bent and feet flat. To stretch the left glute, rest the left ankle on the right thigh, just above the knee; reverse for the right side.\nKeep the crossed foot gently flexed. Reach behind the supporting thigh and draw it towards your chest until you feel mild tension in the buttock of the crossed leg.\nKeep your head, shoulders and pelvis relaxed on the floor. Do not push down on the crossed knee.\nIf you feel knee pain, bring the supporting foot back to the floor or skip the exercise.",
       "avoid": "Do not press on the crossed knee or force rotation.",
       "painLimit": 0
     },
@@ -105,7 +105,7 @@
         6
       ],
       "figure": "",
-      "instructions": "Sit supported by your hands and slowly rotate both knees side to side within a comfortable range.",
+      "instructions": "Sit on the floor with knees bent, feet wider than your hips and hands resting behind you for support.\nSlowly let both knees drift towards one side, allowing the hips to rotate. Keep the movement small enough to remain comfortable; the knees do not need to touch the floor.\nReturn to centre and move towards the other side. One controlled movement to each side counts as one repetition.\nMove from the hips, not by twisting or pressing on your knees. Skip if either knee hurts.",
       "avoid": "Skip if twisting or bending the knees hurts.",
       "painLimit": 0
     },
@@ -130,7 +130,7 @@
         6
       ],
       "figure": "lunge",
-      "instructions": "Stand in a short split stance. Tuck your pelvis gently and shift forward slightly.",
+      "instructions": "Stand near a wall or chair for balance. To stretch the left hip, put your left foot behind you and right foot slightly forward; reverse for the other side. Keep the back heel lifted if comfortable.\nStand tall. Gently tighten your lower abdomen and squeeze the buttock of the back leg. Imagine bringing your belt buckle upwards towards your ribs and your tailbone down towards the floor. This is a small backward pelvic tilt, not a deep squat.\nWithout arching your lower back, shift your whole body forward a few centimetres until you feel a gentle stretch at the front of the back hip, possibly the upper thigh.\nKeep the front knee only slightly bent and breathe normally. Reduce the step or stop if the knee hurts.",
       "avoid": "Keep the front knee comfortably bent; do not lunge deeply.",
       "painLimit": 0
     },
@@ -155,7 +155,7 @@
         6
       ],
       "figure": "quad",
-      "instructions": "Hold a support and gently bring one heel back, only as far as comfortable.",
+      "instructions": "Stand next to a wall or sturdy chair and hold it with one hand.\nBend the knee of the side being stretched and gently hold the ankle or trouser cuff with your free hand. Keep the supporting leg soft and knees roughly beside each other.\nStay upright and gently tighten the buttock of the bent leg; do not arch your lower back or pull hard on the ankle.\nYou should feel a mild stretch in the front thigh, not at the kneecap or tendon. A small knee bend is enough; skip if even that hurts.",
       "avoid": "Skip if knee flexion reproduces tendon pain.",
       "painLimit": 0
     },
@@ -180,7 +180,7 @@
         6
       ],
       "figure": "calf",
-      "instructions": "Place hands against a wall. Step one leg back, heel down, knee straight. Lean gently forward.",
+      "instructions": "Face a wall and place both hands on it. Put the side being stretched behind you, toes pointing forward.\nKeep the back heel on the floor and the back knee comfortably straight, not locked. Bend the front knee slightly.\nLean your body towards the wall until you feel a gentle pull in the upper calf of the back leg. Keep the foot facing forward rather than turning it out.\nHold without bouncing. Reduce your stride if the front knee hurts.",
       "avoid": "Avoid forcing the range.",
       "painLimit": 0
     },
@@ -205,7 +205,7 @@
         6
       ],
       "figure": "",
-      "instructions": "Stand facing a wall. Move one knee gently towards the wall while the heel stays down.",
+      "instructions": "Face a wall, place the foot being worked a short distance from it and use your hands for balance.\nKeeping your heel flat and toes pointing forward, gently move your knee towards the wall over your second or third toe. Stop before knee or ankle pain.\nReturn to the starting position. That is one repetition. Repeat slowly without rocking or lifting the heel.\nIf the movement is comfortable, adjust the foot distance slightly, but do not force more range.",
       "avoid": "Skip if knee pain is reproduced.",
       "painLimit": 0
     },
@@ -226,7 +226,7 @@
         5
       ],
       "figure": "bridge",
-      "instructions": "Lie on your back with knees bent and feet on the floor. Lift the hips, hold two seconds, lower slowly.",
+      "instructions": "Lie on your back with both knees bent, feet flat and about hip-width apart. Place your arms beside you.\nGently tighten your abdomen and squeeze both buttocks. Press through your heels and lift your hips until your shoulders, hips and knees form a comfortable line, or lower if needed.\nHold for two seconds without arching the lower back. Lower slowly until your hips touch the floor.\nFeel the effort mainly in your buttocks. If your hamstrings cramp or knees hurt, reduce the height and adjust your feet.",
       "avoid": "No excessive back arch or knee pain.",
       "painLimit": 3
     },
@@ -247,7 +247,7 @@
         5
       ],
       "figure": "",
-      "instructions": "Lie on your side with knees comfortably bent and heels together. Open the top knee without rolling the pelvis.",
+      "instructions": "Lie on the side opposite the hip you are exercising, with your head supported, hips stacked and knees comfortably bent. Keep your heels together.\nGently tighten your abdomen and lift the top knee a small distance, rotating from the hip. Keep your pelvis facing forward; do not roll onto your back.\nPause briefly, then lower slowly until the knees meet. Keep the feet together throughout.\nYou should feel the effort in the side of the upper buttock. Reduce the range if the knee feels uncomfortable.",
       "avoid": "Do not force hip range.",
       "painLimit": 3
     },
@@ -268,7 +268,7 @@
         5
       ],
       "figure": "",
-      "instructions": "Stand near a support. Slowly rise onto both toes, then lower under control.",
+      "instructions": "Stand with feet hip-width apart and fingertips on a wall or sturdy chair for balance.\nSlowly lift both heels, keeping your weight evenly distributed across the balls of your feet. Keep your ankles from rolling in or out.\nPause briefly at the top, then take two to three seconds to lower both heels to the floor.\nKeep the knees comfortably straight and avoid bouncing or shifting weight away from one leg.",
       "avoid": "Avoid bouncing.",
       "painLimit": 3
     },
@@ -289,7 +289,7 @@
         6
       ],
       "figure": "",
-      "instructions": "Use a stationary bike with light resistance and a comfortable saddle height. Start gently.",
+      "instructions": "Adjust a stationary bike so that your knee stays slightly bent when the pedal is at its lowest point; your hips should not rock as you pedal.\nStart at the lowest comfortable resistance and pedal at an easy conversational pace. Stay seated and avoid sprints or standing climbs.\nUse the first few minutes as a gentle warm-up. Keep the pedalling smooth and reduce resistance if the knees become uncomfortable.\nStop if pain exceeds the prescribed limit or increases progressively, even if the timer is still running.",
       "avoid": "Optional; skip if knee pain increases or is worse the next morning.",
       "painLimit": 3
     },
@@ -310,7 +310,7 @@
         5
       ],
       "figure": "squat",
-      "instructions": "Stand in front of a high chair. Bend both knees only within a comfortable range, three seconds down and three up.",
+      "instructions": "Stand in front of a stable high chair, feet about hip-width apart and toes comfortably turned out.\nReach your hips back as if sitting down, letting both knees bend a small distance and track in the same direction as your toes. Keep both heels down.\nLower for three seconds, only as far as comfortable, then return to standing over three seconds. The chair is a depth guide; you need not sit fully.\nUse a support or a smaller range if needed. Introduce only after physiotherapist approval.",
       "avoid": "Do not introduce until your physio agrees; no deep bends.",
       "painLimit": 3
     },
@@ -331,7 +331,7 @@
         5
       ],
       "figure": "",
-      "instructions": "Use light resistance. Straighten the knee through a comfortable range, then return slowly.",
+      "instructions": "Sit in a leg-extension machine with your back supported, the machine pivot aligned near the knee joint and the pad against the lower shin above the ankle. Use a light clinician-approved resistance.\nSlowly straighten the working knee through the comfortable range over about three seconds; do not snap the knee straight.\nPause briefly and return over about three seconds. Keep your thigh supported and avoid swinging your body.\nIf using a different setup, follow your physiotherapist’s instructions. Stop or shorten the range if tendon pain increases.",
       "avoid": "Avoid painful range. Confirm the exercise with your physio.",
       "painLimit": 3
     },
@@ -352,7 +352,7 @@
         5
       ],
       "figure": "",
-      "instructions": "Use a low step (10–15 cm). Step up and lower slowly, maintaining control.",
+      "instructions": "Stand facing a stable low step, about 10–15 cm high, with a rail or support available.\nPlace the entire foot of the working leg on the step. Press through that foot to rise slowly; keep your knee aligned with your toes and avoid pushing off hard with the trailing leg.\nLower back to the floor slowly, controlling the movement with the working leg. Keep the same foot on the step for that side.\nUse a lower step or support if the knee hurts. Introduce only once cleared.",
       "avoid": "Avoid pushing through pain.",
       "painLimit": 3
     },
@@ -373,7 +373,7 @@
         5
       ],
       "figure": "",
-      "instructions": "With light weights and slightly bent knees, hinge at the hips and return upright.",
+      "instructions": "Stand with feet hip-width apart, holding light weights close to the front of your thighs if prescribed. Soften your knees slightly.\nPush your hips backwards as if closing a door with your buttocks. Keep your back neutral, chest relaxed and the weights close to your legs.\nLower until you feel a comfortable stretch in the hamstrings, without rounding your back. Keep the knee angle nearly unchanged.\nPress your feet into the floor and squeeze your glutes to return upright; do not lean backwards at the top.",
       "avoid": "Avoid rounding the back; no painful loading.",
       "painLimit": 3
     },
@@ -394,7 +394,7 @@
         5
       ],
       "figure": "lunge",
-      "instructions": "Use a supported split stance and lower a small distance under control.",
+      "instructions": "Stand near a support with the working leg forward and the other leg a comfortable step behind, heel lifted. Keep both feet on the floor, not on a bench.\nLower only a small distance by bending both knees; keep the front heel down and front knee tracking over your toes.\nA slight forward torso lean is fine. Press through the front foot to rise slowly, without bouncing.\nUse bodyweight and a shallow range first. This is a later-stage exercise only after reassessment; the Bulgarian variant remains suspended.",
       "avoid": "Only after reassessment. Bulgarian split squats are currently suspended.",
       "painLimit": 3
     },
@@ -415,7 +415,7 @@
         5
       ],
       "figure": "",
-      "instructions": "Make small controlled hops on both feet; land softly.",
+      "instructions": "After clinician clearance, stand with feet hip-width apart on a stable surface in supportive shoes.\nMake a very small hop with both feet together, only a few centimetres off the floor. Land quietly with knees and ankles softly bent.\nReset your balance before the next hop rather than bouncing rapidly.\nKeep the hops low and stop if pain increases or landing control deteriorates.",
       "avoid": "Only after clinician-cleared strength progression; stop if painful.",
       "painLimit": 3
     },
@@ -436,7 +436,7 @@
         5
       ],
       "figure": "",
-      "instructions": "Make small lateral hops, landing with control.",
+      "instructions": "After clinician clearance, stand with knees slightly bent and room to move sideways. Start with short distances.\nMake a small controlled sideways hop onto the indicated side, landing softly with the knee aligned over the foot. Stabilise before returning or repeating as directed by your physiotherapist.\nAvoid long bounds or rapid repeated changes of direction initially.\nStop if you cannot land comfortably and steadily.",
       "avoid": "Only after clinician clearance.",
       "painLimit": 3
     },
@@ -457,7 +457,7 @@
         5
       ],
       "figure": "",
-      "instructions": "Practise low, controlled split steps with soft landings.",
+      "instructions": "After earlier hopping and footwork drills are tolerated and your physiotherapist approves, stand in your normal tennis ready position, feet a little wider than hip-width.\nMake a very small two-footed hop, then land quietly with knees soft and weight balanced across both feet.\nReset your stance after each landing. Keep the movement low and controlled before adding a directional first step.\nStop if knee pain increases or the landings become stiff.",
       "avoid": "Do not introduce before tolerating earlier dynamic loading.",
       "painLimit": 3
     },
@@ -478,7 +478,7 @@
         5
       ],
       "figure": "",
-      "instructions": "Shuffle gently side to side, keeping steps short and controlled.",
+      "instructions": "After clinician clearance, use a clear non-slip area and stand in a comfortable tennis ready position with knees slightly bent.\nTake short sideways steps without crossing your feet. Keep your chest facing forward and your weight balanced.\nChange direction gently, without a sudden plant or hard push-off. Start at walking pace and keep the range small.\nRest when the timer ends; do not turn this into a maximal agility drill.",
       "avoid": "No explosive changes of direction until cleared.",
       "painLimit": 3
     },
@@ -499,7 +499,7 @@
         5
       ],
       "figure": "gun-front",
-      "instructions": "Use the soft round head, lowest speed and light pressure. Keep the device moving. Follow the device manual. Sit with the leg supported and relaxed. Sweep slowly over the fleshy middle and upper front thigh.",
+      "instructions": "Fit the soft round head and choose the lowest speed. Sit with your thigh supported and relaxed; follow the device manual.\nSwitch on before contacting the muscle and rest the head lightly on the fleshy front of the middle thigh, well above the knee.\nGlide slowly up and down the middle and upper front thigh. Keep the gun moving, without pressing hard or staying on one spot.\nYou should feel gentle vibration, never pain. Stop when the timer ends and switch sides.",
       "avoid": "Stay well above the kneecap and painful patellar tendon; avoid the groin and inner upper thigh. Stop for pain, tingling, numbness, bruising or worsening symptoms. Do not use on swollen, bruised or injured tissue, joints, bones, tendons, superficial nerves or blood vessels. Avoid use if a clot is suspected; seek medical advice first if on blood thinners, with bleeding disorders, reduced sensation, osteoporosis or recent surgery.",
       "painLimit": 0
     },
@@ -520,7 +520,7 @@
         5
       ],
       "figure": "gun-back",
-      "instructions": "Use the soft round head, lowest speed and light pressure. Keep the device moving. Follow the device manual. Sit or lie with your thigh supported and relaxed. Sweep over the fleshy middle of the back of the thigh.",
+      "instructions": "Fit the soft round head and choose the lowest speed. Sit or lie so the back of the thigh is relaxed and accessible; follow the device manual.\nPlace the head lightly against the fleshy middle of the back of the thigh.\nGlide slowly along the muscle belly, staying well away from the sitting bone and the back of the knee. Keep moving; do not dig into a tight spot.\nStop immediately for pain, tingling or numbness. Change sides after the timer.",
       "avoid": "Avoid the sitting bone, back of the knee and any spot causing nerve-like symptoms. Stop for pain, tingling, numbness, bruising or worsening symptoms. Do not use on swollen, bruised or injured tissue, joints, bones, tendons, superficial nerves or blood vessels. Avoid use if a clot is suspected; seek medical advice first if on blood thinners, with bleeding disorders, reduced sensation, osteoporosis or recent surgery.",
       "painLimit": 0
     },
@@ -541,7 +541,7 @@
         5
       ],
       "figure": "gun-glute",
-      "instructions": "Use the soft round head, lowest speed and light pressure. Keep the device moving. Follow the device manual. Stand supported or lie on your side. Sweep gently over the fleshy upper outer buttock.",
+      "instructions": "Fit the soft round head and choose the lowest speed. Stand supported or lie on your side with the muscle relaxed; follow the device manual.\nPlace the head lightly on the fleshy upper outer buttock, away from the spine and hip bone.\nMake slow gentle sweeps over that muscle area. Do not press into the deep central buttock or follow pain down the leg.\nStop for radiating pain, tingling or numbness. Change sides after the timer.",
       "avoid": "Avoid the spine, sacrum, hip bone and deep central buttock; stop if symptoms radiate down the leg. Stop for pain, tingling, numbness, bruising or worsening symptoms. Do not use on swollen, bruised or injured tissue, joints, bones, tendons, superficial nerves or blood vessels. Avoid use if a clot is suspected; seek medical advice first if on blood thinners, with bleeding disorders, reduced sensation, osteoporosis or recent surgery.",
       "painLimit": 0
     },
@@ -562,7 +562,7 @@
         5
       ],
       "figure": "gun-calf",
-      "instructions": "Use the soft round head, lowest speed and light pressure. Keep the device moving. Follow the device manual. Sit with your calf relaxed. Sweep lightly over the broad muscle belly of the calf.",
+      "instructions": "Fit the soft round head and choose the lowest speed. Sit comfortably with your calf relaxed and supported; follow the device manual.\nTouch the head lightly to the broad fleshy middle of the back of the lower leg.\nUse slow continuous sweeps over the muscle belly only. Keep away from the back of the knee, Achilles tendon, shin and visible veins.\nDo not treat a swollen, warm or unusually painful calf. Stop for any pain or altered sensation.",
       "avoid": "Avoid the back of the knee, Achilles tendon, shin bone and visible veins. Do not massage a swollen, warm or unusually painful calf; seek medical assessment. Stop for pain, tingling, numbness, bruising or worsening symptoms. Do not use on swollen, bruised or injured tissue, joints, bones, tendons, superficial nerves or blood vessels. Avoid use if a clot is suspected; seek medical advice first if on blood thinners, with bleeding disorders, reduced sensation, osteoporosis or recent surgery.",
       "painLimit": 0
     }

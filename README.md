@@ -1,4 +1,4 @@
-# REHAB v1.1
+# REHAB v1.2
 
 A zero-dependency, static, mobile-first personal rehabilitation PWA. No Replit agent, API keys, Node backend or third-party tracking. The included programme is a draft for clinician review, not a diagnosis. No automatic progression. Do not push through excessive pain.
 
@@ -46,3 +46,7 @@ All health records are localStorage on the current browser/origin. Not encrypted
 Four timed muscle treatments, with left/right switching, safety instructions, simple target-area diagrams and a zero-pain limit. The optional percussion plan is inactive by default pending physiotherapist review. Enable in Plans; scheduled Mon/Wed/Fri. Trial one area first and exclude or skip the others. The starting dose (30 seconds per side, lowest setting, soft round head) is a conservative usability default, not a validated tendon treatment protocol. Do not apply to the patellar tendon or knee. See the clinical reference in Settings and follow the device manual. The app does not control the massage gun.
 
 Existing installations: export your current programme and a full backup before updating. Import the supplied programme JSON only if you are still on the original starter plan; this replaces the programme (not your history). If you have personalised phases or exercises, merge the new percussion entries and plan into your exported programme instead. Updating the hosted files alone does not replace the stored plan.
+
+## Guided session improvements (v1.2)
+
+Tap the timer circle to start, pause or resume. For rep-based sets, tap the circle to begin and confirm completion. Detailed instructions are expanded before each set and available afterwards. The pain rating excludes normal gentle stretching tension and ordinary muscle effort, but includes actual pain anywhere. Pain above the exercise limit blocks further loading of that exercise; stopping or finishing with a high rating records a pain-limited result without blocking the next exercise. Only continue with comfortable exercises. Existing stock instruction text is upgraded by stable exercise ID when it matches the old wording exactly; custom wording, schedules, dosage, phase, settings and history are preserved. No pain-limit changes.
