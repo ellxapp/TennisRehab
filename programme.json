@@ -1,0 +1,671 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026-12-13.2",
+  "title": "REHAB exercise library",
+  "notes": "Draft for physiotherapist review. Both knees: provisional patellar tendon irritation; Bulgarian split squats suspended. No automatic progression. If pain exceeds the exercise limit, stop or modify. If symptoms are worse next morning, reduce load. Seek prompt medical care for hot/red swollen knee, fever, sudden severe pain or inability to straighten it. Optional percussion therapy is for comfortable muscle tissue only, not for treatment of the painful tendon. Confirm suitability with your physiotherapist before enabling.",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11792096/",
+    "https://pubmed.ncbi.nlm.nih.gov/33219115/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10532323/"
+  ],
+  "exercises": [
+    {
+      "id": "wall-sit",
+      "name": "Wall sit",
+      "area": "Knees · quadriceps",
+      "category": "Isometric",
+      "kind": "timed",
+      "sets": 5,
+      "seconds": 30,
+      "reps": 0,
+      "rest": 90,
+      "sides": false,
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "figure": "wall",
+      "instructions": "Lean against a wall, feet hip-width apart. Slide only to a comfortable knee angle. Keep weight even and breathe normally.",
+      "avoid": "Do not deepen the bend or add weights for now. Use the dosage agreed with your physiotherapist.",
+      "painLimit": 3
+    },
+    {
+      "id": "hamstring",
+      "name": "Hamstring stretch",
+      "area": "Hamstrings",
+      "category": "Stretch",
+      "kind": "timed",
+      "sets": 2,
+      "seconds": 30,
+      "reps": 0,
+      "rest": 5,
+      "sides": true,
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "figure": "hamstring",
+      "instructions": "Lie on your back. Use a strap around the foot to raise one leg. Keep the pelvis down and knee slightly bent if needed.",
+      "avoid": "Gentle muscular tension only; no knee or nerve-like pain.",
+      "painLimit": 0
+    },
+    {
+      "id": "glute-stretch",
+      "name": "Figure-four stretch",
+      "area": "Glutes",
+      "category": "Stretch",
+      "kind": "timed",
+      "sets": 2,
+      "seconds": 30,
+      "reps": 0,
+      "rest": 5,
+      "sides": true,
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "figure": "figure4",
+      "instructions": "Lie on your back, cross one ankle over the other thigh. Gently bring the supporting thigh towards you.",
+      "avoid": "Do not press on the crossed knee or force rotation.",
+      "painLimit": 0
+    },
+    {
+      "id": "hip-rotation",
+      "name": "90/90 hip rotation",
+      "area": "Hips",
+      "category": "Mobility",
+      "kind": "reps",
+      "sets": 2,
+      "seconds": 0,
+      "reps": 8,
+      "rest": 15,
+      "sides": false,
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "figure": "",
+      "instructions": "Sit supported by your hands and slowly rotate both knees side to side within a comfortable range.",
+      "avoid": "Skip if twisting or bending the knees hurts.",
+      "painLimit": 0
+    },
+    {
+      "id": "hip-flexor",
+      "name": "Standing hip flexor stretch",
+      "area": "Hip flexors",
+      "category": "Stretch",
+      "kind": "timed",
+      "sets": 2,
+      "seconds": 30,
+      "reps": 0,
+      "rest": 5,
+      "sides": true,
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "figure": "lunge",
+      "instructions": "Stand in a short split stance. Tuck your pelvis gently and shift forward slightly.",
+      "avoid": "Keep the front knee comfortably bent; do not lunge deeply.",
+      "painLimit": 0
+    },
+    {
+      "id": "quad-stretch",
+      "name": "Quadriceps stretch",
+      "area": "Quadriceps",
+      "category": "Stretch",
+      "kind": "timed",
+      "sets": 2,
+      "seconds": 20,
+      "reps": 0,
+      "rest": 5,
+      "sides": true,
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "figure": "quad",
+      "instructions": "Hold a support and gently bring one heel back, only as far as comfortable.",
+      "avoid": "Skip if knee flexion reproduces tendon pain.",
+      "painLimit": 0
+    },
+    {
+      "id": "calf-stretch",
+      "name": "Calf stretch",
+      "area": "Calves",
+      "category": "Stretch",
+      "kind": "timed",
+      "sets": 2,
+      "seconds": 30,
+      "reps": 0,
+      "rest": 5,
+      "sides": true,
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "figure": "calf",
+      "instructions": "Place hands against a wall. Step one leg back, heel down, knee straight. Lean gently forward.",
+      "avoid": "Avoid forcing the range.",
+      "painLimit": 0
+    },
+    {
+      "id": "ankle-mobility",
+      "name": "Ankle mobility",
+      "area": "Ankles",
+      "category": "Mobility",
+      "kind": "reps",
+      "sets": 2,
+      "seconds": 0,
+      "reps": 10,
+      "rest": 10,
+      "sides": true,
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "figure": "",
+      "instructions": "Stand facing a wall. Move one knee gently towards the wall while the heel stays down.",
+      "avoid": "Skip if knee pain is reproduced.",
+      "painLimit": 0
+    },
+    {
+      "id": "bridge",
+      "name": "Glute bridge",
+      "area": "Glutes",
+      "category": "Strength",
+      "kind": "reps",
+      "sets": 3,
+      "seconds": 0,
+      "reps": 12,
+      "rest": 45,
+      "sides": false,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "bridge",
+      "instructions": "Lie on your back with knees bent and feet on the floor. Lift the hips, hold two seconds, lower slowly.",
+      "avoid": "No excessive back arch or knee pain.",
+      "painLimit": 3
+    },
+    {
+      "id": "clamshell",
+      "name": "Clamshell",
+      "area": "Glutes · hip",
+      "category": "Strength",
+      "kind": "reps",
+      "sets": 3,
+      "seconds": 0,
+      "reps": 15,
+      "rest": 30,
+      "sides": true,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "",
+      "instructions": "Lie on your side with knees comfortably bent and heels together. Open the top knee without rolling the pelvis.",
+      "avoid": "Do not force hip range.",
+      "painLimit": 3
+    },
+    {
+      "id": "calf-raise",
+      "name": "Calf raises",
+      "area": "Calves",
+      "category": "Strength",
+      "kind": "reps",
+      "sets": 3,
+      "seconds": 0,
+      "reps": 15,
+      "rest": 45,
+      "sides": false,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "",
+      "instructions": "Stand near a support. Slowly rise onto both toes, then lower under control.",
+      "avoid": "Avoid bouncing.",
+      "painLimit": 3
+    },
+    {
+      "id": "cycle",
+      "name": "Easy cycling",
+      "area": "Lower body",
+      "category": "Recovery",
+      "kind": "timed",
+      "sets": 1,
+      "seconds": 900,
+      "reps": 0,
+      "rest": 0,
+      "sides": false,
+      "days": [
+        2,
+        4,
+        6
+      ],
+      "figure": "",
+      "instructions": "Use a stationary bike with light resistance and a comfortable saddle height. Start gently.",
+      "avoid": "Optional; skip if knee pain increases or is worse the next morning.",
+      "painLimit": 3
+    },
+    {
+      "id": "squat",
+      "name": "Shallow bilateral squat",
+      "area": "Knees",
+      "category": "Strength",
+      "kind": "reps",
+      "sets": 3,
+      "seconds": 0,
+      "reps": 12,
+      "rest": 60,
+      "sides": false,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "squat",
+      "instructions": "Stand in front of a high chair. Bend both knees only within a comfortable range, three seconds down and three up.",
+      "avoid": "Do not introduce until your physio agrees; no deep bends.",
+      "painLimit": 3
+    },
+    {
+      "id": "extension",
+      "name": "Seated leg extension",
+      "area": "Quadriceps",
+      "category": "Strength",
+      "kind": "reps",
+      "sets": 3,
+      "seconds": 0,
+      "reps": 12,
+      "rest": 60,
+      "sides": false,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "",
+      "instructions": "Use light resistance. Straighten the knee through a comfortable range, then return slowly.",
+      "avoid": "Avoid painful range. Confirm the exercise with your physio.",
+      "painLimit": 3
+    },
+    {
+      "id": "step-up",
+      "name": "Low step-up",
+      "area": "Knees · hips",
+      "category": "Strength",
+      "kind": "reps",
+      "sets": 3,
+      "seconds": 0,
+      "reps": 10,
+      "rest": 45,
+      "sides": true,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "",
+      "instructions": "Use a low step (10–15 cm). Step up and lower slowly, maintaining control.",
+      "avoid": "Avoid pushing through pain.",
+      "painLimit": 3
+    },
+    {
+      "id": "rdl",
+      "name": "Romanian deadlift",
+      "area": "Hamstrings · glutes",
+      "category": "Strength",
+      "kind": "reps",
+      "sets": 3,
+      "seconds": 0,
+      "reps": 10,
+      "rest": 60,
+      "sides": false,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "",
+      "instructions": "With light weights and slightly bent knees, hinge at the hips and return upright.",
+      "avoid": "Avoid rounding the back; no painful loading.",
+      "painLimit": 3
+    },
+    {
+      "id": "split",
+      "name": "Regular split squat",
+      "area": "Knees · hips",
+      "category": "Strength",
+      "kind": "reps",
+      "sets": 3,
+      "seconds": 0,
+      "reps": 8,
+      "rest": 60,
+      "sides": true,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "lunge",
+      "instructions": "Use a supported split stance and lower a small distance under control.",
+      "avoid": "Only after reassessment. Bulgarian split squats are currently suspended.",
+      "painLimit": 3
+    },
+    {
+      "id": "hops",
+      "name": "Small two-legged hops",
+      "area": "Knees · calves",
+      "category": "Sport",
+      "kind": "reps",
+      "sets": 3,
+      "seconds": 0,
+      "reps": 15,
+      "rest": 60,
+      "sides": false,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "",
+      "instructions": "Make small controlled hops on both feet; land softly.",
+      "avoid": "Only after clinician-cleared strength progression; stop if painful.",
+      "painLimit": 3
+    },
+    {
+      "id": "lateral",
+      "name": "Lateral hops",
+      "area": "Knees · hips",
+      "category": "Sport",
+      "kind": "reps",
+      "sets": 3,
+      "seconds": 0,
+      "reps": 8,
+      "rest": 60,
+      "sides": true,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "",
+      "instructions": "Make small lateral hops, landing with control.",
+      "avoid": "Only after clinician clearance.",
+      "painLimit": 3
+    },
+    {
+      "id": "split-step",
+      "name": "Tennis split steps",
+      "area": "Lower body",
+      "category": "Sport",
+      "kind": "reps",
+      "sets": 3,
+      "seconds": 0,
+      "reps": 15,
+      "rest": 45,
+      "sides": false,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "",
+      "instructions": "Practise low, controlled split steps with soft landings.",
+      "avoid": "Do not introduce before tolerating earlier dynamic loading.",
+      "painLimit": 3
+    },
+    {
+      "id": "shuffle",
+      "name": "Lateral footwork",
+      "area": "Lower body",
+      "category": "Sport",
+      "kind": "timed",
+      "sets": 4,
+      "seconds": 20,
+      "reps": 0,
+      "rest": 60,
+      "sides": false,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "",
+      "instructions": "Shuffle gently side to side, keeping steps short and controlled.",
+      "avoid": "No explosive changes of direction until cleared.",
+      "painLimit": 3
+    },
+    {
+      "id": "percussion-quad",
+      "name": "Percussion gun: Quadriceps",
+      "area": "Front of thigh",
+      "category": "Percussion therapy",
+      "kind": "timed",
+      "sets": 1,
+      "seconds": 30,
+      "reps": 0,
+      "rest": 5,
+      "sides": true,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "gun-front",
+      "instructions": "Use the soft round head, lowest speed and light pressure. Keep the device moving. Follow the device manual. Sit with the leg supported and relaxed. Sweep slowly over the fleshy middle and upper front thigh.",
+      "avoid": "Stay well above the kneecap and painful patellar tendon; avoid the groin and inner upper thigh. Stop for pain, tingling, numbness, bruising or worsening symptoms. Do not use on swollen, bruised or injured tissue, joints, bones, tendons, superficial nerves or blood vessels. Avoid use if a clot is suspected; seek medical advice first if on blood thinners, with bleeding disorders, reduced sensation, osteoporosis or recent surgery.",
+      "painLimit": 0
+    },
+    {
+      "id": "percussion-ham",
+      "name": "Percussion gun: Hamstrings",
+      "area": "Back of thigh",
+      "category": "Percussion therapy",
+      "kind": "timed",
+      "sets": 1,
+      "seconds": 30,
+      "reps": 0,
+      "rest": 5,
+      "sides": true,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "gun-back",
+      "instructions": "Use the soft round head, lowest speed and light pressure. Keep the device moving. Follow the device manual. Sit or lie with your thigh supported and relaxed. Sweep over the fleshy middle of the back of the thigh.",
+      "avoid": "Avoid the sitting bone, back of the knee and any spot causing nerve-like symptoms. Stop for pain, tingling, numbness, bruising or worsening symptoms. Do not use on swollen, bruised or injured tissue, joints, bones, tendons, superficial nerves or blood vessels. Avoid use if a clot is suspected; seek medical advice first if on blood thinners, with bleeding disorders, reduced sensation, osteoporosis or recent surgery.",
+      "painLimit": 0
+    },
+    {
+      "id": "percussion-glute",
+      "name": "Percussion gun: Glutes",
+      "area": "Upper outer buttock",
+      "category": "Percussion therapy",
+      "kind": "timed",
+      "sets": 1,
+      "seconds": 30,
+      "reps": 0,
+      "rest": 5,
+      "sides": true,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "gun-glute",
+      "instructions": "Use the soft round head, lowest speed and light pressure. Keep the device moving. Follow the device manual. Stand supported or lie on your side. Sweep gently over the fleshy upper outer buttock.",
+      "avoid": "Avoid the spine, sacrum, hip bone and deep central buttock; stop if symptoms radiate down the leg. Stop for pain, tingling, numbness, bruising or worsening symptoms. Do not use on swollen, bruised or injured tissue, joints, bones, tendons, superficial nerves or blood vessels. Avoid use if a clot is suspected; seek medical advice first if on blood thinners, with bleeding disorders, reduced sensation, osteoporosis or recent surgery.",
+      "painLimit": 0
+    },
+    {
+      "id": "percussion-calf",
+      "name": "Percussion gun: Calves",
+      "area": "Back of lower leg",
+      "category": "Percussion therapy",
+      "kind": "timed",
+      "sets": 1,
+      "seconds": 30,
+      "reps": 0,
+      "rest": 5,
+      "sides": true,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "figure": "gun-calf",
+      "instructions": "Use the soft round head, lowest speed and light pressure. Keep the device moving. Follow the device manual. Sit with your calf relaxed. Sweep lightly over the broad muscle belly of the calf.",
+      "avoid": "Avoid the back of the knee, Achilles tendon, shin bone and visible veins. Do not massage a swollen, warm or unusually painful calf; seek medical assessment. Stop for pain, tingling, numbness, bruising or worsening symptoms. Do not use on swollen, bruised or injured tissue, joints, bones, tendons, superficial nerves or blood vessels. Avoid use if a clot is suspected; seek medical advice first if on blood thinners, with bleeding disorders, reduced sensation, osteoporosis or recent surgery.",
+      "painLimit": 0
+    }
+  ],
+  "programmes": [
+    {
+      "id": "knee",
+      "name": "Knee rehabilitation",
+      "area": "Both knees",
+      "active": true,
+      "phase": "settle",
+      "phases": [
+        {
+          "id": "settle",
+          "name": "1 · Settle symptoms",
+          "description": "Continue tolerable wall sits. Bulgarian split squats suspended. Confirm dosage with physio.",
+          "items": [
+            "wall-sit",
+            "bridge",
+            "clamshell",
+            "calf-raise",
+            "cycle"
+          ]
+        },
+        {
+          "id": "strength",
+          "name": "2 · Rebuild strength",
+          "description": "Requires physio approval, improving stairs and morning symptoms. Introduce new loading one exercise at a time; not all at once.",
+          "items": [
+            "squat",
+            "extension",
+            "step-up",
+            "rdl",
+            "calf-raise"
+          ]
+        },
+        {
+          "id": "capacity",
+          "name": "3 · Increase capacity",
+          "description": "Clinician-guided heavier resistance after lower loads are tolerated. Starting doses below are placeholders; tailor with physio.",
+          "items": [
+            "squat",
+            "extension",
+            "rdl",
+            "split",
+            "calf-raise"
+          ]
+        },
+        {
+          "id": "sport",
+          "name": "4 · Return to tennis",
+          "description": "Only after clearance and tolerance of progressive loading. Introduce drills gradually.",
+          "items": [
+            "hops",
+            "lateral",
+            "split-step",
+            "shuffle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mobility",
+      "name": "Lower body mobility",
+      "area": "Hips, hamstrings, calves",
+      "active": true,
+      "phase": "daily",
+      "phases": [
+        {
+          "id": "daily",
+          "name": "Daily mobility",
+          "description": "Gentle, optional stretches within comfortable range. Skip any that reproduce knee pain.",
+          "items": [
+            "hamstring",
+            "glute-stretch",
+            "hip-rotation",
+            "hip-flexor",
+            "quad-stretch",
+            "calf-stretch",
+            "ankle-mobility"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "percussion",
+      "name": "Percussion gun recovery",
+      "area": "Quadriceps, hamstrings, glutes and calves",
+      "active": false,
+      "phase": "gentle",
+      "phases": [
+        {
+          "id": "gentle",
+          "name": "Gentle muscle relaxation",
+          "description": "Optional adjunct, not tendon treatment. Enable only after confirming suitability with your physiotherapist and checking the device manual. Trial one area first; skip any sensitive areas. Start with 30 seconds per side at low speed, three days a week, away from painful tendons. No automatic progression.",
+          "items": [
+            "percussion-quad",
+            "percussion-ham",
+            "percussion-glute",
+            "percussion-calf"
+          ]
+        }
+      ]
+    }
+  ]
+}
